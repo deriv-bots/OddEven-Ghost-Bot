@@ -76,13 +76,13 @@ Check out our latest performance tracking screenshots from actual trading runs:
   <table border="0">
     <tr>
       <td align="center" width="33%">
-        <img src="YOUR_RESULT_IMAGE_1" alt="Result 1" width="100%"/>
+        <img src="https://github.com/user-attachments/assets/fe2fb730-314e-4967-a26e-67b105c1340c" alt="Result 1" width="100%"/>
       </td>
       <td align="center" width="33%">
-        <img src="YOUR_RESULT_IMAGE_2" alt="Result 2" width="100%"/>
+        <img src="https://github.com/user-attachments/assets/fe2fb730-314e-4967-a26e-67b105c1340c" alt="Result 2" width="100%"/>
       </td>
       <td align="center" width="33%">
-        <img src="YOUR_RESULT_IMAGE_3" alt="Result 3" width="100%"/>
+        <img src="https://github.com/user-attachments/assets/fe2fb730-314e-4967-a26e-67b105c1340c" alt="Result 3" width="100%"/>
       </td>
     </tr>
   </table>
@@ -102,6 +102,13 @@ Check out our latest performance tracking screenshots from actual trading runs:
 | **Accumulators Ghost Bot** | Accumulators | ~~$100~~ **$50** | Disciplined high-growth compounding |
 
 > 🆓 **Looking for Free Bots?** Check out our library of 500+ free bots at [github.com/deriv-bots](https://github.com/deriv-bots).
+
+---
+
+<p align="center">
+  <a href="https://wa.me/254747204803"><img src="https://img.shields.io/badge/WhatsApp-Chat-25D366?logo=whatsapp&logoColor=white" alt="WhatsApp"></a>
+  <a href="https://t.me/Deriv_Pro"><img src="https://img.shields.io/badge/Telegram-Message-26A5E4?logo=telegram&logoColor=white" alt="Telegram"></a>
+</p>
 
 ---
 
